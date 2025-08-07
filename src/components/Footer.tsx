@@ -1,0 +1,149 @@
+import { Separator } from "@/components/ui/separator";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook, Send } from "lucide-react";
+
+const Footer = () => {
+  return (
+    <footer className="bg-primary text-primary-foreground">
+      <div className="container mx-auto px-4 py-16">
+        <div className="grid lg:grid-cols-4 gap-12">
+          {/* Company Info */}
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-2xl font-bold mb-2">
+                Omega3<span className="text-accent">Pure</span>
+              </h3>
+              <p className="opacity-90 leading-relaxed">
+                Leading manufacturer of premium plant-based omega-3 products. 
+                11 years of excellence in sustainable nutrition solutions.
+              </p>
+            </div>
+            
+            <div className="space-y-3">
+              <div className="flex items-center gap-3">
+                <Phone className="w-5 h-5" />
+                <span>+1 (555) 123-4567</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <Mail className="w-5 h-5" />
+                <span>info@omega3pure.com</span>
+              </div>
+              <div className="flex items-center gap-3">
+                <MapPin className="w-5 h-5" />
+                <span>Austin, Texas, USA</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div className="space-y-6">
+            <h4 className="text-lg font-semibold">Quick Links</h4>
+            <nav className="space-y-3">
+              <a href="#home" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Home
+              </a>
+              <a href="#products" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Products
+              </a>
+              <a href="#benefits" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Benefits
+              </a>
+              <a href="#quality" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Quality Assurance
+              </a>
+              <a href="#about" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                About Us
+              </a>
+              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Contact
+              </a>
+            </nav>
+          </div>
+
+          {/* Products */}
+          <div className="space-y-6">
+            <h4 className="text-lg font-semibold">Our Products</h4>
+            <nav className="space-y-3">
+              <a href="#products" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Omega-3 Powder
+              </a>
+              <a href="#products" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Omega-3 Oil
+              </a>
+              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Custom Solutions
+              </a>
+              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Bulk Orders
+              </a>
+              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+                Technical Support
+              </a>
+            </nav>
+          </div>
+
+          {/* Newsletter */}
+          <div className="space-y-6">
+            <h4 className="text-lg font-semibold">Stay Updated</h4>
+            <p className="opacity-90">
+              Subscribe to our newsletter for the latest product updates, 
+              research insights, and industry news.
+            </p>
+            
+            <div className="space-y-3">
+              <div className="flex gap-2">
+                <Input 
+                  placeholder="Enter your email"
+                  className="bg-primary-foreground/10 border-primary-foreground/20 text-primary-foreground placeholder:text-primary-foreground/60"
+                />
+                <Button variant="premium" size="icon">
+                  <Send className="w-4 h-4" />
+                </Button>
+              </div>
+              <p className="text-sm opacity-75">
+                We respect your privacy. Unsubscribe at any time.
+              </p>
+            </div>
+
+            {/* Social Links */}
+            <div className="flex gap-4">
+              <Button variant="ghost" size="icon" className="text-primary-foreground hover:text-accent">
+                <Linkedin className="w-5 h-5" />
+              </Button>
+              <Button variant="ghost" size="icon" className="text-primary-foreground hover:text-accent">
+                <Twitter className="w-5 h-5" />
+              </Button>
+              <Button variant="ghost" size="icon" className="text-primary-foreground hover:text-accent">
+                <Facebook className="w-5 h-5" />
+              </Button>
+            </div>
+          </div>
+        </div>
+
+        <Separator className="my-12 bg-primary-foreground/20" />
+
+        {/* Bottom Footer */}
+        <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+          <div className="text-sm opacity-75">
+            © 2024 Omega3Pure. All rights reserved. | 11 Years of Manufacturing Excellence
+          </div>
+          
+          <div className="flex gap-6 text-sm">
+            <a href="#" className="opacity-75 hover:opacity-100 hover:text-accent transition-colors">
+              Privacy Policy
+            </a>
+            <a href="#" className="opacity-75 hover:opacity-100 hover:text-accent transition-colors">
+              Terms of Service
+            </a>
+            <a href="#" className="opacity-75 hover:opacity-100 hover:text-accent transition-colors">
+              Quality Certificates
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
