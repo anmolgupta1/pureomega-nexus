@@ -12,7 +12,7 @@ const Footer = () => {
           <div className="space-y-6">
             <div>
               <h3 className="text-2xl font-bold mb-2">
-                Omega3<span className="text-accent">Pure</span>
+                Aamruth Virgin <span className="text-accent">Omega</span>
               </h3>
               <p className="opacity-90 leading-relaxed">
                 Leading manufacturer of premium plant-based omega-3 products. 
@@ -27,7 +27,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5" />
-                <span>info@omega3pure.com</span>
+                <span>info@aamruthomega.com</span>
               </div>
               <div className="flex items-center gap-3">
                 <MapPin className="w-5 h-5" />
@@ -126,7 +126,7 @@ const Footer = () => {
         {/* Bottom Footer */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-sm opacity-75">
-            © 2024 Omega3Pure. All rights reserved. | 11 Years of Manufacturing Excellence
+            © 2024 Aamruth Virgin Omega. All rights reserved. | 11 Years of Manufacturing Excellence
           </div>
           
           <div className="flex gap-6 text-sm">

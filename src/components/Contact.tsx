@@ -42,7 +42,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold mb-2">Email</h3>
-                  <p className="text-muted-foreground">info@omega3pure.com</p>
+                  <p className="text-muted-foreground">info@aamruthomega.com</p>
                   <p className="text-sm text-muted-foreground">24-hour response guarantee</p>
                 </div>
               </div>

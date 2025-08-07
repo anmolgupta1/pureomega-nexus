@@ -15,7 +15,7 @@ const Header = () => {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4" />
-                <span>info@omega3pure.com</span>
+                <span>info@aamruthomega.com</span>
               </div>
             </div>
             <div className="text-primary font-medium">
@@ -28,7 +28,7 @@ const Header = () => {
         <div className="flex items-center justify-between py-4">
           <div className="flex items-center">
             <h1 className="text-2xl font-bold text-primary">
-              Omega3<span className="text-accent">Pure</span>
+              Aamruth Virgin <span className="text-accent">Omega</span>
             </h1>
           </div>
           
