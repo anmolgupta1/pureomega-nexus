@@ -124,7 +124,7 @@ const About = () => {
           </blockquote>
           <div className="text-primary-foreground">
             <div className="font-semibold text-lg">Dr. Sarah Chen</div>
-            <div className="opacity-80">Founder & CEO, Aamruth Virgin Omega</div>
+            <div className="opacity-80">Founder & CEO, Aamruth Virgin Omega 3</div>
           </div>
         </div>
       </div>

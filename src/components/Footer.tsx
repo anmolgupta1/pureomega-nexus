@@ -12,7 +12,7 @@ const Footer = () => {
           <div className="space-y-6">
             <div>
               <h3 className="text-2xl font-bold mb-2">
-                Aamruth Virgin <span className="text-accent">Omega</span>
+                Aamruth Virgin <span className="text-accent">Omega 3</span>
               </h3>
               <p className="opacity-90 leading-relaxed">
                 Leading manufacturer of premium plant-based omega-3 products. 
@@ -23,15 +23,15 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center gap-3">
                 <Phone className="w-5 h-5" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 9448142399</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5" />
-                <span>info@aamruthomega.com</span>
+                <span>enquiry@aamruthomega3.in</span>
               </div>
               <div className="flex items-center gap-3">
                 <MapPin className="w-5 h-5" />
-                <span>Austin, Texas, USA</span>
+                <span>Sanjay Nagar, Bengaluru, India</span>
               </div>
             </div>
           </div>
@@ -126,7 +126,11 @@ const Footer = () => {
         {/* Bottom Footer */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-sm opacity-75">
-            © 2024 Aamruth Virgin Omega. All rights reserved. | 11 Years of Manufacturing Excellence
+            © 2024 Aamruth Virgin Omega 3. All rights reserved. | 11 Years of Manufacturing Excellence
+            <div className="mt-2 space-y-1">
+              <div>FSSAI Number: 11225331000301</div>
+              <div>GST Number: 29CIFPS8395M1Z2</div>
+            </div>
           </div>
           
           <div className="flex gap-6 text-sm">

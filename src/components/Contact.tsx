@@ -29,7 +29,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold mb-2">Phone</h3>
-                  <p className="text-muted-foreground">+1 (555) 123-4567</p>
+                  <p className="text-muted-foreground">+91 9448142399</p>
                   <p className="text-sm text-muted-foreground">Mon-Fri, 9AM-6PM EST</p>
                 </div>
               </div>
@@ -42,7 +42,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold mb-2">Email</h3>
-                  <p className="text-muted-foreground">info@aamruthomega.com</p>
+                  <p className="text-muted-foreground">enquiry@aamruthomega3.in</p>
                   <p className="text-sm text-muted-foreground">24-hour response guarantee</p>
                 </div>
               </div>
@@ -57,8 +57,8 @@ const Contact = () => {
                   <h3 className="font-semibold mb-2">Manufacturing Facility</h3>
                   <p className="text-muted-foreground">
                     123 Innovation Drive<br />
-                    Austin, Texas 78701<br />
-                    United States
+                    Sanjay Nagar, Bengaluru<br />
+                    India
                   </p>
                 </div>
               </div>

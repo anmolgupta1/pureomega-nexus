@@ -11,11 +11,11 @@ const Header = () => {
             <div className="flex items-center gap-6">
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 9448142399</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4" />
-                <span>info@aamruthomega.com</span>
+                <span>enquiry@aamruthomega3.in</span>
               </div>
             </div>
             <div className="text-primary font-medium">
@@ -28,7 +28,7 @@ const Header = () => {
         <div className="flex items-center justify-between py-4">
           <div className="flex items-center">
             <h1 className="text-2xl font-bold text-primary">
-              Aamruth Virgin <span className="text-accent">Omega</span>
+              Aamruth Virgin <span className="text-accent">Omega 3</span>
             </h1>
           </div>
           
