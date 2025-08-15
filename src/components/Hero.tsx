@@ -18,7 +18,7 @@ const Hero = () => {
               </h1>
               
               <p className="text-xl text-muted-foreground leading-relaxed">
-                11 Years of Manufacturing Excellence | 100% Natural | Sustainably Sourced
+                14 Years of Manufacturing Excellence | Est. 01-08-2009 | 100% Natural | Sustainably Sourced
               </p>
             </div>
             
@@ -61,7 +61,7 @@ const Hero = () => {
             {/* Floating stats card */}
             <div className="absolute -bottom-6 -left-6 bg-card p-6 rounded-xl shadow-lg border">
               <div className="text-center">
-                <div className="text-3xl font-bold text-primary">11+</div>
+                <div className="text-3xl font-bold text-primary">14+</div>
                 <div className="text-sm text-muted-foreground">Years Experience</div>
               </div>
             </div>

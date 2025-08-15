@@ -128,6 +128,8 @@ const Contact = () => {
                         <SelectItem value="sample">Product Samples</SelectItem>
                         <SelectItem value="bulk">Bulk Pricing</SelectItem>
                         <SelectItem value="technical">Technical Specifications</SelectItem>
+                        <SelectItem value="wellness">Wellness Inquiry</SelectItem>
+                        <SelectItem value="fortification">Fortification of any food product</SelectItem>
                         <SelectItem value="partnership">Partnership Opportunity</SelectItem>
                         <SelectItem value="general">General Inquiry</SelectItem>
                       </SelectContent>
