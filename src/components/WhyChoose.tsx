@@ -21,7 +21,7 @@ const WhyChoose = () => {
     {
       icon: <Award className="w-12 h-12 text-primary" />,
       title: "Premium Quality",
-      description: "11 years of manufacturing excellence with consistent omega-3 content, third-party testing, and complete batch traceability."
+      description: "14 years of manufacturing excellence with consistent omega-3 content, third-party testing, and complete batch traceability."
     },
     {
       icon: <Globe className="w-12 h-12 text-primary" />,
@@ -75,7 +75,7 @@ const WhyChoose = () => {
         <div className="mt-20 bg-gradient-hero rounded-2xl p-12 text-center">
           <div className="grid md:grid-cols-4 gap-8">
             <div className="text-primary-foreground">
-              <div className="text-4xl font-bold mb-2">11+</div>
+              <div className="text-4xl font-bold mb-2">14+</div>
               <div className="text-lg opacity-90">Years Experience</div>
             </div>
             <div className="text-primary-foreground">

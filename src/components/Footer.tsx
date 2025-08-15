@@ -16,7 +16,7 @@ const Footer = () => {
               </h3>
               <p className="opacity-90 leading-relaxed">
                 Leading manufacturer of premium plant-based omega-3 products. 
-                11 years of excellence in sustainable nutrition solutions.
+                14 years of excellence in sustainable nutrition solutions.
               </p>
             </div>
             
@@ -126,7 +126,7 @@ const Footer = () => {
         {/* Bottom Footer */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-sm opacity-75">
-            © 2024 Aamruth Virgin Omega 3. All rights reserved. | 11 Years of Manufacturing Excellence
+            © 2024 Aamruth Virgin Omega 3. All rights reserved. | 14 Years of Manufacturing Excellence
             <div className="mt-2 space-y-1">
               <div>FSSAI Number: 11225331000301</div>
               <div>GST Number: 29CIFPS8395M1Z2</div>

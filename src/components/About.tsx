@@ -9,7 +9,7 @@ const About = () => {
           <div className="space-y-8">
             <div className="space-y-4">
               <h2 className="text-4xl font-bold">
-                <span className="text-primary">11 Years</span> of Plant-Based Innovation
+                <span className="text-primary">14 Years</span> of Plant-Based Innovation
               </h2>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 Founded with a vision to provide pure, sustainable nutrition, we've dedicated over a decade 

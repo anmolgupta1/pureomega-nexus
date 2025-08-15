@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Shield, Award, Leaf } from "lucide-react";
-import heroImage from "@/assets/hero-flaxseeds.jpg";
+import heroImage from "/lovable-uploads/2f494968-4cae-408e-8c9a-a917efaf021c.png";
 
 const Hero = () => {
   return (

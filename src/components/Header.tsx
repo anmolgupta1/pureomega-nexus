@@ -19,7 +19,7 @@ const Header = () => {
               </div>
             </div>
             <div className="text-primary font-medium">
-              11 Years of Manufacturing Excellence
+              14 Years of Manufacturing Excellence
             </div>
           </div>
         </div>
