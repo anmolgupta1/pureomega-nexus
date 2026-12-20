@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Beaker, Droplets, Zap, Heart, CheckCircle } from "lucide-react";
@@ -30,7 +31,9 @@ const ProductShowcase = () => {
                 />
               </div>
               <CardTitle className="text-2xl font-bold text-primary">
-                Plant-Based Omega-3 Powder
+                <Link to="/products/omega-3-powder" className="hover:underline">
+                  Plant-Based Omega-3 Powder
+                </Link>
               </CardTitle>
               <p className="text-muted-foreground">
                 Fine mesh powder for superior mixing and bioavailability
@@ -76,11 +79,11 @@ const ProductShowcase = () => {
               </div>
 
               <div className="flex gap-3">
-                <Button variant="outline" className="flex-1">
-                  Technical Specs
+                <Button variant="outline" className="flex-1" asChild>
+                  <Link to="/products/omega-3-powder">View Details &amp; Lab Reports</Link>
                 </Button>
-                <Button variant="hero" className="flex-1">
-                  Request Sample
+                <Button variant="hero" className="flex-1" asChild>
+                  <Link to="/#contact">Request Sample</Link>
                 </Button>
               </div>
             </CardContent>
@@ -97,7 +100,9 @@ const ProductShowcase = () => {
                 />
               </div>
               <CardTitle className="text-2xl font-bold text-primary">
-                Plant-Based Omega-3 Oil
+                <Link to="/products/omega-3-oil" className="hover:underline">
+                  Plant-Based Omega-3 Oil
+                </Link>
               </CardTitle>
               <p className="text-muted-foreground">
                 Cold-pressed oil for maximum potency and purity
@@ -143,11 +148,11 @@ const ProductShowcase = () => {
               </div>
 
               <div className="flex gap-3">
-                <Button variant="outline" className="flex-1">
-                  Technical Specs
+                <Button variant="outline" className="flex-1" asChild>
+                  <Link to="/products/omega-3-oil">View Details &amp; Lab Reports</Link>
                 </Button>
-                <Button variant="hero" className="flex-1">
-                  Request Sample
+                <Button variant="hero" className="flex-1" asChild>
+                  <Link to="/#contact">Request Sample</Link>
                 </Button>
               </div>
             </CardContent>

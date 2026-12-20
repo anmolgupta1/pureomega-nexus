@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -29,9 +30,9 @@ const Footer = () => {
                 <Mail className="w-5 h-5" />
                 <span>enquiry@aamruthomega3.in</span>
               </div>
-              <div className="flex items-center gap-3">
-                <MapPin className="w-5 h-5" />
-                <span>Sanjay Nagar, Bengaluru, India</span>
+              <div className="flex items-start gap-3">
+                <MapPin className="w-5 h-5 mt-0.5 flex-shrink-0" />
+                <span>#5, 1st Main, 16 Cross Road, AECS Layout, Sanjay Nagar, Bangalore – 560 094, Karnataka</span>
               </div>
             </div>
           </div>
@@ -40,24 +41,24 @@ const Footer = () => {
           <div className="space-y-6">
             <h4 className="text-lg font-semibold">Quick Links</h4>
             <nav className="space-y-3">
-              <a href="#home" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              <Link to="/#home" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Home
-              </a>
-              <a href="#products" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#products" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Products
-              </a>
-              <a href="#benefits" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#benefits" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Benefits
-              </a>
-              <a href="#quality" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#quality" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Quality Assurance
-              </a>
-              <a href="#about" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#about" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 About Us
-              </a>
-              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Contact
-              </a>
+              </Link>
             </nav>
           </div>
 
@@ -65,21 +66,21 @@ const Footer = () => {
           <div className="space-y-6">
             <h4 className="text-lg font-semibold">Our Products</h4>
             <nav className="space-y-3">
-              <a href="#products" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              <Link to="/products/omega-3-powder" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Omega-3 Powder
-              </a>
-              <a href="#products" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/products/omega-3-oil" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Omega-3 Oil
-              </a>
-              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Custom Solutions
-              </a>
-              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Bulk Orders
-              </a>
-              <a href="#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
+              </Link>
+              <Link to="/#contact" className="block opacity-90 hover:opacity-100 hover:text-accent transition-colors">
                 Technical Support
-              </a>
+              </Link>
             </nav>
           </div>
 
@@ -126,10 +127,10 @@ const Footer = () => {
         {/* Bottom Footer */}
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-sm opacity-75">
-            © 2024 Aamruth Virgin Omega 3. All rights reserved. | 14 Years of Manufacturing Excellence
+            © 2026 SSS Industries — Aamruth Virgin Omega 3. All rights reserved. | 14 Years of Manufacturing Excellence
             <div className="mt-2 space-y-1">
-              <div>FSSAI Number: 11225331000301</div>
-              <div>GST Number: 29CIFPS8395M1Z2</div>
+              <div>FSSAI Lic. No.: 11225331000301</div>
+              <div>GST: 29CIFPS8395M1Z2</div>
             </div>
           </div>
           
@@ -140,9 +141,9 @@ const Footer = () => {
             <a href="#" className="opacity-75 hover:opacity-100 hover:text-accent transition-colors">
               Terms of Service
             </a>
-            <a href="#" className="opacity-75 hover:opacity-100 hover:text-accent transition-colors">
+            <Link to="/products/omega-3-oil#lab-verification" className="opacity-75 hover:opacity-100 hover:text-accent transition-colors">
               Quality Certificates
-            </a>
+            </Link>
           </div>
         </div>
       </div>
