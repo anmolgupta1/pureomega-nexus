@@ -2,8 +2,8 @@ import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Beaker, Droplets, Zap, Heart, CheckCircle } from "lucide-react";
-import powderImage from "@/assets/omega3-powder.jpg";
-import oilImage from "@/assets/omega3-oil.jpg";
+import powderImage from "@/assets/powder-200g-front.jpg";
+import oilImage from "@/assets/oil-500ml-front.jpg";
 
 const ProductShowcase = () => {
   return (
@@ -23,11 +23,11 @@ const ProductShowcase = () => {
           {/* Omega-3 Powder */}
           <Card className="group hover:shadow-premium transition-all duration-300 hover:-translate-y-2 border-primary/10">
             <CardHeader className="text-center pb-8">
-              <div className="relative mx-auto mb-6 w-64 h-64 rounded-xl overflow-hidden">
+              <div className="relative mx-auto mb-6 w-72 h-72 rounded-xl overflow-hidden bg-[#f7f6f2] border border-primary/10">
                 <img 
                   src={powderImage}
-                  alt="Plant-Based Omega-3 Powder"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  alt="Aamruth Virgin Omega 3 Powder — 200 GM Pouch"
+                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
               <CardTitle className="text-2xl font-bold text-primary">
@@ -92,11 +92,11 @@ const ProductShowcase = () => {
           {/* Omega-3 Oil */}
           <Card className="group hover:shadow-premium transition-all duration-300 hover:-translate-y-2 border-primary/10">
             <CardHeader className="text-center pb-8">
-              <div className="relative mx-auto mb-6 w-64 h-64 rounded-xl overflow-hidden">
+              <div className="relative mx-auto mb-6 w-72 h-72 rounded-xl overflow-hidden bg-[#f7f6f2] border border-primary/10">
                 <img 
                   src={oilImage}
-                  alt="Plant-Based Omega-3 Oil"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  alt="Aamruth Virgin Omega 3 Oil — 500 ML Bottle"
+                  className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
               <CardTitle className="text-2xl font-bold text-primary">

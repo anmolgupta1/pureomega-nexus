@@ -44,8 +44,18 @@ import {
   type ProductBenefit,
   type ProductData,
 } from "@/data/products";
-import oilImage from "@/assets/omega3-oil.jpg";
-import powderImage from "@/assets/omega3-powder.jpg";
+import oil500Front from "@/assets/oil-500ml-front.jpg";
+import oil500Back from "@/assets/oil-500ml-back.jpg";
+import oil200Front from "@/assets/oil-200ml-front.jpg";
+import oil200Back from "@/assets/oil-200ml-back.jpg";
+import powderFront from "@/assets/powder-200g-front.jpg";
+import powderBack from "@/assets/powder-200g-back.jpg";
+
+const PACK_IMAGES: Record<string, { front: string; back: string; label: string }> = {
+  "oil-200ml": { front: oil200Front, back: oil200Back, label: "200 ML Jar" },
+  "oil-500ml": { front: oil500Front, back: oil500Back, label: "500 ML Jar" },
+  "powder-200g": { front: powderFront, back: powderBack, label: "200 GM Pouch" },
+};
 
 interface ProductPageViewProps {
   product: ProductData;
@@ -64,9 +74,11 @@ const benefitIconMap: Record<ProductBenefit["icon"], typeof Leaf> = {
 
 const ProductPageView = ({ product }: ProductPageViewProps) => {
   const [selectedPackId, setSelectedPackId] = useState(product.packs[0].id);
+  const [viewSide, setViewSide] = useState<"front" | "back">("front");
 
   useEffect(() => {
     setSelectedPackId(product.packs[0].id);
+    setViewSide("front");
   }, [product]);
 
   useEffect(() => {
@@ -79,9 +91,14 @@ const ProductPageView = ({ product }: ProductPageViewProps) => {
 
   const selectedPack =
     product.packs.find((pack) => pack.id === selectedPackId) ?? product.packs[0];
-  const productImage = product.imageKey === "oil" ? oilImage : powderImage;
+  const activeImages = PACK_IMAGES[selectedPack.id] ?? {
+    front: product.imageKey === "oil" ? oil500Front : powderFront,
+    back: product.imageKey === "oil" ? oil500Back : powderBack,
+    label: selectedPack.label,
+  };
+  const productImage = viewSide === "front" ? activeImages.front : activeImages.back;
   const otherProduct = product.slug === "omega-3-oil" ? PRODUCTS.powder : PRODUCTS.oil;
-  const otherProductImage = otherProduct.imageKey === "oil" ? oilImage : powderImage;
+  const otherProductImage = otherProduct.imageKey === "oil" ? oil500Front : powderFront;
 
   const orderWhatsAppUrl = buildWhatsAppUrl(
     `Hello SSS Industries, I'd like to order / enquire about ${product.name} — ${selectedPack.label} (${selectedPack.netWeight}, MRP ₹${selectedPack.price}).`
@@ -128,34 +145,57 @@ const ProductPageView = ({ product }: ProductPageViewProps) => {
         <section className="py-12 md:py-16 bg-gradient-subtle">
           <div className="container mx-auto px-4">
             <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-              {/* Image Column */}
-              <div className="lg:col-span-5">
-                <div className="relative rounded-2xl overflow-hidden shadow-premium border border-primary/15 bg-card aspect-square max-w-md mx-auto">
+              {/* Image Column (Front / Back Studio Gallery synced to Selected Pack) */}
+              <div className="lg:col-span-5 space-y-4">
+                <div className="relative rounded-2xl overflow-hidden shadow-premium border border-primary/15 bg-[#f7f6f2] aspect-square max-w-md mx-auto">
                   <img
                     src={productImage}
-                    alt={product.imageAlt}
-                    className="w-full h-full object-cover"
+                    alt={`${product.name} — ${selectedPack.label} (${viewSide} view)`}
+                    className="w-full h-full object-contain transition-opacity duration-200"
                   />
-                  {/* Vegetarian symbol matching printed label */}
-                  <div
-                    className="absolute top-4 right-4 bg-white/95 rounded-md p-1.5 shadow-soft border border-green-700"
-                    title="100% Vegetarian"
-                  >
-                    <div className="w-5 h-5 border-2 border-green-700 flex items-center justify-center rounded-[2px]">
-                      <div className="w-2.5 h-2.5 rounded-full bg-green-700" />
-                    </div>
-                  </div>
-                  <div className="absolute bottom-4 left-4 right-4 bg-background/95 backdrop-blur-sm rounded-xl p-3 border border-primary/15 shadow-soft flex items-center justify-between">
+                  <div className="absolute bottom-3 left-3 right-3 bg-background/90 backdrop-blur-sm rounded-xl px-3.5 py-2.5 border border-primary/15 shadow-soft flex items-center justify-between">
                     <div>
-                      <div className="text-xs text-muted-foreground font-medium">Made in India</div>
-                      <div className="text-sm font-semibold text-primary">
-                        {COMPANY_INFO.manufacturer}
+                      <div className="text-[11px] text-muted-foreground font-medium">
+                        {selectedPack.label} • {viewSide === "front" ? "Front View" : "Back Label"}
+                      </div>
+                      <div className="text-xs font-semibold text-primary">
+                        Made in India • {COMPANY_INFO.manufacturer}
                       </div>
                     </div>
                     <Badge className="bg-primary text-primary-foreground">
                       {product.highlights[0].value} ALA
                     </Badge>
                   </div>
+                </div>
+
+                {/* Thumbnail Switcher */}
+                <div className="flex items-center justify-center gap-3 max-w-md mx-auto">
+                  {(["front", "back"] as const).map((side) => {
+                    const isSelected = viewSide === side;
+                    const thumbSrc = side === "front" ? activeImages.front : activeImages.back;
+                    return (
+                      <button
+                        key={side}
+                        type="button"
+                        onClick={() => setViewSide(side)}
+                        aria-pressed={isSelected}
+                        className={`flex items-center gap-2.5 rounded-xl p-1.5 pr-3 border-2 transition-all bg-card ${
+                          isSelected
+                            ? "border-primary shadow-soft"
+                            : "border-border hover:border-primary/40"
+                        }`}
+                      >
+                        <img
+                          src={thumbSrc}
+                          alt={`${selectedPack.label} ${side} thumbnail`}
+                          className="w-12 h-12 rounded-lg object-contain bg-[#f7f6f2]"
+                        />
+                        <span className="text-xs font-semibold text-foreground capitalize">
+                          {side === "front" ? "Front View" : "Back Label"}
+                        </span>
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
 
@@ -581,11 +621,11 @@ const ProductPageView = ({ product }: ProductPageViewProps) => {
           <div className="container mx-auto px-4">
             <Card className="max-w-4xl mx-auto border-primary/15 shadow-soft overflow-hidden">
               <div className="grid sm:grid-cols-12 items-center">
-                <div className="sm:col-span-4 h-48 sm:h-full">
+                <div className="sm:col-span-4 h-56 sm:h-full bg-[#f7f6f2] flex items-center justify-center p-2">
                   <img
                     src={otherProductImage}
                     alt={otherProduct.imageAlt}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-contain max-h-56"
                   />
                 </div>
                 <div className="sm:col-span-8 p-6 sm:p-8 space-y-3">
