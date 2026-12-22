@@ -96,7 +96,7 @@ export const COMPANY_INFO = {
   address: "#5, 1st Main, 16 Cross Road, AECS Layout, Sanjay Nagar, Bangalore – 560 094, Karnataka",
   phoneDisplay: "+91-9448142399",
   whatsappDigits: "919448142399",
-  email: "enquiry@aamruthomega3.in",
+  email: "rsridhar220962@gmail.com",
   website: "www.aamruthomega3.in",
   fssai: "11225331000301",
   gst: "29CIFPS8395M1Z2",

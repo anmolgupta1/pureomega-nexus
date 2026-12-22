@@ -21,11 +21,11 @@ const Header = () => {
                 <span>+91 9448142399</span>
               </a>
               <a
-                href="mailto:enquiry@aamruthomega3.in"
+                href="mailto:rsridhar220962@gmail.com"
                 className="hidden sm:flex items-center gap-2 hover:text-primary transition-colors"
               >
                 <Mail className="w-4 h-4" />
-                <span>enquiry@aamruthomega3.in</span>
+                <span>rsridhar220962@gmail.com</span>
               </a>
             </div>
             <div className="text-primary font-medium text-xs sm:text-sm">

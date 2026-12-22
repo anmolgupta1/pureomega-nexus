@@ -119,12 +119,12 @@ const About = () => {
         {/* Founder's Message */}
         <div className="mt-20 bg-gradient-hero rounded-2xl p-12 text-center">
           <blockquote className="text-xl text-primary-foreground/90 mb-6 max-w-3xl mx-auto italic">
-            "Our commitment to providing the purest, most sustainable omega-3 solutions drives us every day. 
-            We believe that what's good for your health should also be good for our planet."
+            "As Nature’s Prescription, ALA Omega 3, truly is Password for Complete Health, 
+            because it delivers holistic benefits to mankind."
           </blockquote>
           <div className="text-primary-foreground">
-            <div className="font-semibold text-lg">Dr. Sarah Chen</div>
-            <div className="opacity-80">Founder & CEO, Aamruth Virgin Omega 3</div>
+            <div className="font-semibold text-lg">Sridhar Ramakrishnan</div>
+            <div className="opacity-80">Visionary Founder, Aamruth Virgin Omega 3</div>
           </div>
         </div>
       </div>
