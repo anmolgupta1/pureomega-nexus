@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Shield, Award, Leaf } from "lucide-react";
-import heroImage from "/lovable-uploads/2f494968-4cae-408e-8c9a-a917efaf021c.png";
+import heroImage from "@/assets/aamruth-lineup.jpg";
 
 const Hero = () => {
   return (
@@ -49,13 +49,12 @@ const Hero = () => {
           </div>
           
           <div className="relative">
-            <div className="relative rounded-2xl overflow-hidden shadow-premium">
+            <div className="relative rounded-2xl overflow-hidden shadow-premium bg-[#f6f5f0] border border-primary/10">
               <img 
                 src={heroImage} 
-                alt="Premium golden flaxseeds - source of pure plant-based omega-3"
-                className="w-full h-[600px] object-cover"
+                alt="Aamruth Virgin Omega 3 Oil (500 ML & 200 ML) and Powder (200 GM) product lineup"
+                className="w-full aspect-[4/3] object-contain"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/10 to-transparent"></div>
             </div>
             
             {/* Floating stats card */}

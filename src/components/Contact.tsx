@@ -30,7 +30,7 @@ const Contact = () => {
                 <div>
                   <h3 className="font-semibold mb-2">Phone</h3>
                   <p className="text-muted-foreground">+91 9448142399</p>
-                  <p className="text-sm text-muted-foreground">Mon-Fri, 9AM-6PM EST</p>
+                  <p className="text-sm text-muted-foreground">Mon-Fri, 9AM-6PM IST</p>
                 </div>
               </div>
             </Card>
@@ -42,7 +42,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold mb-2">Email</h3>
-                  <p className="text-muted-foreground">enquiry@aamruthomega3.in</p>
+                  <p className="text-muted-foreground">rsridhar220962@gmail.com</p>
                   <p className="text-sm text-muted-foreground">24-hour response guarantee</p>
                 </div>
               </div>
@@ -56,9 +56,9 @@ const Contact = () => {
                 <div>
                   <h3 className="font-semibold mb-2">Manufacturing Facility</h3>
                   <p className="text-muted-foreground">
-                    123 Innovation Drive<br />
-                    Sanjay Nagar, Bengaluru<br />
-                    India
+                    #5, 1st Main, 16 Cross Road<br />
+                    AECS Layout, Sanjay Nagar<br />
+                    Bangalore – 560 094, Karnataka
                   </p>
                 </div>
               </div>
@@ -72,8 +72,8 @@ const Contact = () => {
                 <div>
                   <h3 className="font-semibold mb-2">Business Hours</h3>
                   <p className="text-muted-foreground">
-                    Monday - Friday: 9:00 AM - 6:00 PM EST<br />
-                    Saturday: 10:00 AM - 2:00 PM EST<br />
+                    Monday - Friday: 9:00 AM - 6:00 PM IST<br />
+                    Saturday: 10:00 AM - 2:00 PM IST<br />
                     Sunday: Closed
                   </p>
                 </div>
